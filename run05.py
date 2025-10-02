@@ -5,7 +5,7 @@ from tensorflow.keras.models import Sequential
 from tensorflow.keras.layers import Dense, Conv2D, Flatten, MaxPooling2D
 from tensorflow.keras.datasets import cifar10
 from tensorflow.keras.layers import Flatten, Dense
-import matplotlib.pyplot as plt
+
 import datetime
 import numpy as np
 import os
@@ -247,7 +247,7 @@ y_test = to_categorical(y_test, 100)
 activations_list = {
 #    "XASINLU": xasinlu,
 
-#    "RSXASINLU150": rs_xasinlu150,
+#    "RSXASINLU050": rs_xasinlu050,
 #    "RSGELUS157": rsgelus157,
     
     "RSXASINLU100": rs_xasinlu100,
